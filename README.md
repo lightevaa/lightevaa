@@ -1,76 +1,86 @@
-# 👋 Hi, I'm Anisha Sahu
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=AI+%26+Machine+Learning+Developer;Full+Stack+Web+Developer;Exploring+Agentic+AI+%26+AI+Agents;Building+Intelligent+Digital+Solutions" alt="Typing SVG" />
-</p>
+<h1 align="center">👋 Hi, I'm Anisha Sahu</h1>
 
 <h3 align="center">
-  🚀 AI Developer | Machine Learning Enthusiast | Full Stack Developer
+  🤖 AI Developer | Machine Learning | Agentic AI | Full Stack Developer
 </h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+Developer;Machine+Learning+Enthusiast;Exploring+Agentic+AI+%26+AI+Agents;Full+Stack+Web+Developer;Building+Intelligent+Digital+Solutions" alt="Typing SVG" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20ML-Developer-00D9FF?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Full%20Stack-Developer-7B61FF?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agentic%20AI-Explorer-FF4B91?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-Explorer-9B59B6?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-FF4B91?style=for-the-badge&logo=react&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lightevaa&label=Profile%20Views&color=00D9FF&style=flat-square" />
 </p>
 
 ---
 
 ## 💫 About Me
 
-I'm a passionate developer interested in building intelligent applications by combining **Artificial Intelligence, Machine Learning, and Full Stack Development**.
+I'm a passionate developer interested in building intelligent and scalable applications using **Artificial Intelligence, Machine Learning, Agentic AI, and Full Stack Development**.
 
-I enjoy transforming ideas into practical digital solutions, developing interactive web applications, experimenting with ML models, and exploring the future of autonomous AI agents.
+I enjoy transforming ideas into practical digital solutions, experimenting with ML models, developing modern web applications, and exploring autonomous AI agents.
 
-- 🤖 Exploring Artificial Intelligence & Machine Learning.
-- 🧠 Learning Agentic AI, AI Agents, and LLM-based applications.
-- 💻 Building responsive and scalable Full Stack applications.
-- 📊 Interested in data analysis, predictive models, and automation.
-- ☁️ Exploring Cloud Computing, APIs, and DevOps.
-- 🚀 Always learning, building, and improving my skills.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Learning Generative AI, LLMs, and Agentic AI.
+- 💻 Developing modern Full Stack web applications.
+- 📊 Interested in data analytics and predictive modeling.
+- 🔗 Working with APIs and intelligent automation.
+- ☁️ Exploring Cloud Computing and DevOps.
+- 🚀 Always learning, building, and innovating.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack & Technologies
 
-### 🤖 AI / Machine Learning
+### 🤖 AI & Machine Learning
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" />
 </p>
 
-`Machine Learning` `Deep Learning` `NumPy` `Pandas` `Matplotlib` `Scikit-learn` `Data Analysis` `Model Training`
+`Python` `NumPy` `Pandas` `Matplotlib` `Scikit-learn` `Machine Learning` `Deep Learning` `Data Analysis` `Model Evaluation`
 
 ### 🧠 Generative AI & Agentic AI
+
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
-`Generative AI` `LLMs` `Prompt Engineering` `AI Agents` `Agentic AI` `RAG` `LangChain` `AI Automation`
+`Generative AI` `LLMs` `Prompt Engineering` `AI Agents` `Agentic AI` `RAG` `LangChain` `AI Automation` `Multi-Agent Systems`
 
 ### 🌐 Full Stack Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,laravel,mysql,tailwind,bootstrap" />
 </p>
 
-`React` `Node.js` `Laravel` `MySQL` `TypeScript` `Tailwind CSS` `ShadCN` `Axios` `REST APIs`
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Node.js` `Laravel` `MySQL` `Tailwind CSS` `ShadCN` `Axios` `REST APIs`
 
-### ⚙️ Tools & Technologies
+### ⚙️ Tools & Platforms
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,aws" />
 </p>
 
-`Git` `GitHub` `VS Code` `Postman` `API Integration` `Cloud Computing`
+`Git` `GitHub` `VS Code` `Postman` `Linux` `Docker` `AWS` `API Integration`
 
 ---
 
 ## 🧠 Currently Learning
 
 - Advanced Machine Learning Algorithms
-- Deep Learning & Neural Networks
+- Deep Learning and Neural Networks
 - Generative AI and Large Language Models
-- Agentic AI and Multi-Agent Systems
-- LangChain and Retrieval-Augmented Generation (RAG)
-- AI-powered Full Stack Applications
+- Agentic AI and Autonomous AI Agents
+- LangChain and Retrieval-Augmented Generation
+- AI-powered Application Development
 - Cloud Deployment and API Security
 
 ---
@@ -78,28 +88,32 @@ I enjoy transforming ideas into practical digital solutions, developing interact
 ## 🚀 Featured Projects
 
 ### 🔹 Data Management System
-A web-based application focused on efficient data management, import/export functionality, asset history, quality checks, and API integration.
+
+A web application focused on data import/export, asset history, quality checks, and API integration.
 
 ### 🔹 ImperaInsights Dashboard
-An interactive dashboard featuring KPI analytics, advanced filtering, data exports, and real-time visualizations.
+
+An interactive dashboard featuring KPI analytics, advanced filters, data exports, and visual reporting.
 
 ### 🔹 Machine Learning Projects
-Practical implementations of Machine Learning algorithms, including regression, prediction, data preprocessing, and model evaluation.
+
+Practical implementations of regression, prediction, data preprocessing, and machine learning model evaluation.
 
 ### 🔹 Java & Python Programs
-Programming projects and practical implementations focused on problem-solving, logic building, and core programming concepts.
+
+Programming practicals and projects focused on problem-solving, programming logic, and core concepts.
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lightevaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=7B61FF" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lightevaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=lightevaa&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lightevaa&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lightevaa&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img src="https://streak-stats.demolab.com?user=lightevaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -116,10 +130,10 @@ Programming projects and practical implementations focused on problem-solving, l
 
 <p align="center">
   <a href="mailto:anishasahu1107@email.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/lightevaa">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
