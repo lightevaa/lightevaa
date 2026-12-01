@@ -107,22 +107,37 @@ Programming practicals and projects focused on problem-solving, programming logi
 
 ## 📊 GitHub Statistics
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lightevaa&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lightevaa&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lightevaa&theme=tokyonight"
+    width="95%"
+    alt="GitHub Profile Summary"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lightevaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lightevaa&theme=tokyonight"
+    height="170"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lightevaa&theme=tokyonight"
+    height="170"
+    alt="Most Used Languages"
+  />
 </p>
-
----
-
-## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lightevaa/lightevaa/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img
+    src="https://streak-stats.demolab.com?user=lightevaa&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
+
 
 ---
 
